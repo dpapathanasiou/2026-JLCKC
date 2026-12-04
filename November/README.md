@@ -104,3 +104,99 @@
     > Later, it came to mean to the residence of retired shogun.
 - また、そこに住む親王や将軍の敬称としても使われた。
     > It was also used as an honorific title for the princes and generals themselves.
+
+# 16, 17, 18 [名乗りを上げる](<./2026 NOVEMBER 16-18.pdf>)
+
+### なのりをあげる
+
+> to give one's name; to introduce oneself​  
+> to announce one's candidacy​
+
+- 競争などに参加する意思を表明する。
+    > The act of indicating your intention to participate in a competition.
+- 武士は、戦う前に大音声で自分の名前や身分を告げるのが儀礼で、それを「名乗り」という。
+    > It was a ritual for samurai to announce their name and status out loud before going into battle.
+- それから、「名乗りを上げる」は、競争に加わることを周囲に示す意になった。
+    > Since then, the expression came to mean showing those around you that you are joining a competition.
+
+# 19, 20 [牡丹鍋](<2026 NOVEMBER 19-20.pdf>)
+
+### ぼたんなべ
+
+> boar meat hot pot; boar stew
+
+- 猪の肉を使った味噌じたての鍋物。
+    > Freshly brewed miso stew using wild boar meat.
+- 猪鍋。
+    > Boar hotpot.
+- 「獅子に牡丹」の図柄は、昔から良い取り合わせの一つ。
+    > The expression originates from the combination of "lion and peony," a classic design that symbolizes harmony and balance.
+- 獅子に猪をかけ、「しし」と言えば「牡丹」が猪の肉の異称となった。
+    > The imagery of a lion chasing a boar, and their sound similarities, evolved into another name for boar meat.
+
+# 21, 22 [一蓮托生](<./2026 NOVEMBER 21-22.pdf>)
+
+### いちれんたくしょう
+
+> sharing one's lot with another; being in the same boat​
+
+- 最後まで他の人と行動や運命をともにすること。
+    > To share one's actions and fate with another person until the end.
+- 死後、極楽浄土で同じ蓮の花の上に生まれ変わること。
+    > Being reborn as the same lotus flower in paradise after death is another way of expressing this sentiment.
+- 漢訳仏典には例がなく、日本の阿弥陀信仰から出た言葉とされる。
+    > There is no example of this term in Chinese translations of Buddhist scriptures, and it is said to have originated from the Japanese belief in the Amida Butsu.
+
+# 23, 24, 25 [旗色](<./2026 NOVEMBER 23-25.pdf>)
+
+### はたいろ 
+
+> situation; outlook​  
+> one's allegiance; affiliation; position​
+
+- 戦い･議論などの形勢。
+   > A situation such as a battle, argument, or discussion.
+- 「旗色が悪い（形勢が良くない）」などと使う。
+    > It is used in sayings such as "the color of the flag is bad (i.e., the situation is not good)".
+- 「旗色」は、戦場で軍議が翻るようす。
+    > The expression comes from military flags flying on the battlefield.
+- それを見ればそのときの戦いの形勢がわかった。
+    > As in, looking at the color of the flag lets you know the current state of the battle. 
+- 転じて、一般に形勢をいうようになった。
+    > In turn, this term came to refer to being shorthand for a situation in general.
+
+# 26, 27 [ごまかす](<./2026 NOVEMBER 26-27.pdf>)
+
+> to deceive; to cheat; to swindle​  
+> to falsify; to misrepresent; to lie about; to tamper with; to fiddle; to doctor; to cook  
+> to evade (a question, taxes, etc.); to dodge; to gloss over (a mistake, fault, etc.); to smooth over; to get one's way out of (a difficult situation); to explain away
+
+- 人目をあざむいて不正を働く。
+    > To deceive others and engage in dishonest behavior.
+- とりつくろう。
+    > To gloss over or put on a false front.
+- 江戸時代に「胡麻胴乱」という菓子があり、その中が空洞で見かけ倒しであったからとする説がある。
+    > One theory suggests the term originates from "goma-dōran, " a type of confection from the Edo period that was hollow inside, making it appear more substantial than it actually was.
+- 「誤魔化」は、当て字。
+    > The kanji spelling "*gomaka*" is a case of *"ateji,"* or using kanji for their phonetic value rather than their original meaning.
+
+# 28, 29 [因果](<./2026 NOVEMBER 28-29.pdf>)
+
+### いんが
+
+> cause and effect; causality​  
+> karma; fate  
+> unfortunate; unlucky; ill-fated​
+
+- 原因と結果。
+    > Cause and effect.
+- 不運な巡り合わせ。
+    > An unfortunate turn of events.
+- 「因果な身の上を語る」などと使う。
+    > Used in phrases such as "to speak of one's fateful circumstances."
+- 仏教で説明する「原因と結果の法則」のこと。
+    > Refers to the "law of cause and effect" as explained in Buddhism.
+- 良いことをすればいい結果が、悪いことをすれば悪い結果が生まれるという考えう。
+    > It is the belief that good deeds lead to good results, while bad deeds lead to bad results.
+- 鎌倉時代以後、とくに前世での悪い行いに対する報いの意で用いられた。
+    > From the Kamakura period onward, the term was used specifically to refer to retribution for bad deeds committed in a past life.
