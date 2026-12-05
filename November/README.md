@@ -200,3 +200,19 @@
     > It is the belief that good deeds lead to good results, while bad deeds lead to bad results.
 - 鎌倉時代以後、とくに前世での悪い行いに対する報いの意で用いられた。
     > From the Kamakura period onward, the term was used specifically to refer to retribution for bad deeds committed in a past life.
+
+# 30, [December](<../December/README.md>) 1, 2 [脚色](<../December/2026 NOVEMBER 30 - DECEMBER 1-2.pdf>)
+
+### きゃくしょく
+
+> dramatization (e.g. of a novel); dramatisation; adaptation (for the stage or screen)​  
+> embellishment (of the facts); exaggeration; dramatization; embroidery​
+
+- 事件や物語に手を加え、芝居･映画などに適した形にすること。
+    > The act of adapting an incident or story to make it suitable for a play, movie, or similar medium.
+- また、事実を誇張すること。
+    > It also refers to the exaggeration of facts.
+- 古代中国では、科挙（官吏登用試験）のときに提出する身分証明書の意であった。
+    > In ancient China, the term originally referred to the identification documents submitted during the imperial examinations (for the selection of government officials).
+- のち、俗に芝居の役柄や筋書きをいうようになり、日本でも同じ意で用いられた。
+    > Later, it came to be used colloquially to refer to roles and plots in plays, and was adopted in Japan with the same meaning.
