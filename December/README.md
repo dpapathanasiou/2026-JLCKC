@@ -39,7 +39,7 @@
 - 「只今帰りました」などを略したもの。
     > It is a shortened form of phrases such as "I'm home now."
 - 「只今」は、たった今の意。
-    > "Just now means at this very moment.
+    > "Just now" means at this very moment.
 
 # 7, 8, 9 [てっちり](<./2026 DECEMBER 7-9.pdf>)
 
