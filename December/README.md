@@ -26,3 +26,41 @@
     > It is decorated with a demon on the outside and Otafuku, a traditional symbol of happiness and prosperity, on the inside; when sake is poured into it, it foams.
 - 明治時代に使われた語。
     > This was a term used during the Meiji era.
+
+# 5, 6 [ただいま](<./2026 DECEMBER 5-6.pdf>)
+
+> I'm home! I'm back! It's me!​  
+> now; at present; at the moment
+> just now; a moment ago  
+> at once; right away; in a minute; shortly; soon
+
+- 帰ってきたときの言葉。
+    > A phrase used when returning home.
+- 「只今帰りました」などを略したもの。
+    > It is a shortened form of phrases such as "I'm home now."
+- 「只今」は、たった今の意。
+    > "Just now means at this very moment.
+
+# 7, 8, 9 [てっちり](<./2026 DECEMBER 7-9.pdf>)
+
+> boiled fugu dish
+
+- 河豚を使ったちり鍋。
+    > A hot pot stew made with "*fugu*", or pufferfish.
+- 「てっちり」の「てっ（てつ）」は、鉄砲の略。
+    > The "*te*" in the first part of the expression is short for "*teppō*," which means gun or rifle.
+- 河豚の毒に当たると命が危ないことからついた俗称。
+    > This colloquial name comes from the fact that pufferfish poisoning can be life-threatening.
+- 河豚の刺身を「てっさ」と呼ぶのも同様。
+    > The same applies to "*tessa*," the name for pufferfish sashimi.
+
+# 10, 11 [頭打ち](<./2026 DECEMBER 10-11.pdf>)
+
+### あたまうち
+
+> reaching a peak; reaching the limit; plateauing; maxing out​
+
+- 一定の基準、または限界に達し、それ以上進むなくなること。
+    > Reaching a certain level or limit, without the ability to ascend any further.
+- 相場用語から出た言葉で、もとは上がり続けていた相場が、それより上がらなくなるという意。
+    > This term originated in the stock market, originally referring to a market that had been rising continuously but then stopped going any higher.
