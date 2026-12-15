@@ -64,3 +64,16 @@
     > Reaching a certain level or limit, without the ability to ascend any further.
 - 相場用語から出た言葉で、もとは上がり続けていた相場が、それより上がらなくなるという意。
     > This term originated in the stock market, originally referring to a market that had been rising continuously but then stopped going any higher.
+
+# 12, 13 [おあいそ](<./2026 DECEMBER 12-13.pdf>)
+
+> compliments; civilities; courtesies; flattery​  
+> hospitality; special treatment; entertainment  
+> bill or check at a restaurant
+
+- 飲食店での代金や勘定書き。
+    > The bill or receipt at a restaurant.
+- 本来は、店側が言う言葉。
+    > Originally, this was a term used by restaurant staff.
+- 「愛想がなくて申し訳ありませんが」などと言いながらお客に勘定書きを渡していたのが、やがて勘定そのものを指すようになった。
+    > They would hand the bill to a customer while saying something along the lines of, "I'm sorry for being so rude," and over time, that expression came to refer to the bill itself.
