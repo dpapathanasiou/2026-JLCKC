@@ -77,3 +77,48 @@
     > Originally, this was a term used by restaurant staff.
 - 「愛想がなくて申し訳ありませんが」などと言いながらお客に勘定書きを渡していたのが、やがて勘定そのものを指すようになった。
     > They would hand the bill to a customer while saying something along the lines of, "I'm sorry for being so rude," and over time, that expression came to refer to the bill itself.
+
+# 14, 15, 16 [外連味のない](<./2026 DECEMBER 14-16.pdf>)
+
+### けれんみのない
+
+> lack of pretense, affectation, or showiness​
+
+- はったりや、ごまかしのないのこと。
+    > Something that is free of bluffs or deception.
+- 「外連」は、歌舞伎や人形浄瑠璃で、早変わり、宙乗りなどの奇抜さを狙った演出のことをいう。
+    > In Kabuki and Bunraku, the term "*gairen*" refers to theatrical effects, such as quick-change acts and aerial stunts, designed to create a sense of the extraordinary.
+- それから、はったり、ごまかしという意が生まれた。
+    > From this, bluff and deception came to be associated with this term.
+
+# 17, 18 [億劫](<./2026 DECEMBER 17-18.pdf>)
+
+### おっくう
+
+> troublesome; bothersome; tiresome; annoying​
+
+- わずわしくて気が進まないこと。
+    > Something that is bothersome and causes reluctance.
+- 「何をするのも億劫だ」などと使う。
+    > It is used in phrases such as "I find everything to be a chore."
+- 仏教では「おくこう」または「おっくう」と読む。
+    > In Buddhism, it is read as "*okukō*" or "*okku*."
+- 「劫」は、測定できないほど長い時間のこと。
+    > The second character refers to a period of time so long it cannot be measured.
+- 「億劫」は、それの一億倍。
+    > The combined term means one hundred million times that!
+- つまり、気が遠くなるほど長い時間をいう言葉。
+    > In other words, it is a term describing a period of time so long it boggles the mind.
+
+# 19, 20 [下にも置かない](<./2026 DECEMBER 19-20.pdf>)
+
+### したにもおかない
+
+> giving a royal welcome; extending every courtesy​
+
+- 人を大切にもてなすこと。
+    > To treat people with the utmost respect and hospitality.
+- 「下にも置かぬもてなし」などと使う。
+    > Used in expressions such as "hospitality that places no one in a lower seat."
+- 下座（下位の座席）に置かず、上座（上位の人が座る座席）に置くという意から。
+    > This stems from the idea of not seating someone in the lower seat (reserved for those of lower status) but rather in the upper seat (reserved for those of higher status).
