@@ -122,3 +122,48 @@
     > Used in expressions such as "hospitality that places no one in a lower seat."
 - 下座（下位の座席）に置かず、上座（上位の人が座る座席）に置くという意から。
     > This stems from the idea of not seating someone in the lower seat (reserved for those of lower status) but rather in the upper seat (reserved for those of higher status).
+
+# 21, 22, 23 [爪弾き](<./2026 DECEMBER 21-23.pdf>)
+
+### つまはじき
+
+> shunning; ostracism; exclusion; rejection; snub; leaving someone out; giving someone the cold shoulder​  
+> flick of one's finger to express disgust, scorn, disapproval, etc.​
+
+- 人を嫌って排斥すること。
+    > The act of disliking and ostracizing someone.
+- 「仲間内から爪弾きにされる」などと使う。
+    > It is used in expressions such as "being ostracized by one's peers."
+- 仏教で「弾指」と言って、親指の腹に人差し指（または中指）の先を当てて強く弾き、音を立てることから出た語といわれる。
+    > In Buddhism, this is called "*dan-shi*," and it is said to derive from the action of placing the tip of the index finger (or middle finger) against the pad of the thumb and snapping it forcefully to make a sound.
+- 許可・歓喜・警告などを表すとされるが、便所から出て手を洗うときや、不浄なものを見たときに、これを払い除く所作としても行われた。
+    > While it is said to signify permission, joy, or a warning, it was also performed as a gesture to ward off impurity when washing one's hands after using the restroom or upon seeing something unclean.
+
+# 24, 25 [クリスマス](<./2026 DECEMBER 24-25.pdf>)
+
+> Christmas
+
+- 十二月二十五日の、イエス・キリストの降誕祭。
+    > December 25 marks the Feast of the Nativity of Jesus Christ.
+- クリスマスの「クリス」はキリスト「マス」は祭日という意。
+    > The "mas" in Christmas means "feast day," so the combined phrase refers to a celebration of Christ.
+- ただし、キリストがこの日に生まれたという確証はない。
+    > However, there is no definitive proof that Christ was born on this day.
+- 太陽の新生を祝う「冬至の祭り」と結びついたものとされる。
+    > It is believed to have become associated with the "Winter Solstice Festival," which celebrates the rebirth of the sun.
+
+# 26, 27 [つけ](<./2026 DECEMBER 26-27.pdf>)
+
+> bill; bill of sale; payment invoice​  
+> tab for later payment; credit​
+
+- 勘定書き。
+    > An account entry.
+- 請求書。
+    > An invoice.
+- または、あとでまとめて代金を払うこと。
+    > Or, paying for something in a lump sum, later.
+- 「つけ」は、「つける」が名詞化したもので、金額を帳簿につけることをいう。
+    > This expression is the noun form of the verb "*tsukeru*," which means to record an amount in the ledger.
+- 悪いことや無理をしたことの報いがあらわれるという意の「つけが回ってくる」は、あとから請求書が回ってくるということから。
+    > The phrase "*tsuke ga mawaru*," which means that the consequences of bad deeds or reckless behavior will eventually catch up with you, derives from the idea that an invoice will eventually be sent later.
