@@ -167,3 +167,34 @@
     > This expression is the noun form of the verb "*tsukeru*," which means to record an amount in the ledger.
 - 悪いことや無理をしたことの報いがあらわれるという意の「つけが回ってくる」は、あとから請求書が回ってくるということから。
     > The phrase "*tsuke ga mawaru*," which means that the consequences of bad deeds or reckless behavior will eventually catch up with you, derives from the idea that an invoice will eventually be sent later.
+
+# 28, 29, 30 [佳境](<./2026 DECEMBER 28-30.pdf>)
+
+### かきょう
+
+> most interesting part (of a story); climax; good part​  
+> scenic spot; beautiful place​
+
+- 興味深く面白い部分・場面。
+    > A fascinating or entertaining part or scene.
+- 「話が佳境に入る」などと使う。
+    > It is used in phrases such as "the story reaches its climax."
+- もとは、景色のよいところの意。
+    > Originally, it referred to a place with a beautiful view.
+- 「佳」は、形や質がよい意。
+    > The first character means "good" in terms of form or quality.
+- そこから、味のよい部分、興味深く面白い部分の意が派生した。
+    > From this, the nuance of meaning "a delicious part," or "a fascinating or entertaining part," was derived.
+
+# 31, January 1 [けりをつける](<./2026 DECEMBER 31 - JANUARY 1.pdf>)
+
+> to settle; to finish; to bring to an end​
+
+- 簡単には決着のつかなかったことを、何らかの結論を出して締めくくる。
+    > This phrase is used to bring a matter that could not be easily resolved to a close by reaching some sort of conclusion.
+- 和歌や俳句などでは、助動詞「けり」で終わるものが多い。
+    > In waka and haiku, many poems end with the auxiliary verb "*keri*."
+- また、平曲（平家物語を琵琶に合わせて語るもの）などの物語でも、「...けり」と終わる。
+    > Furthermore, narratives such as "*Heikyoku*," a recitation of "*The Tale of the Heike*" accompanied by the "*biwa*" (Japanese lute), also end with "...*keri*."
+- こうしたことから、「けり」が、終幕の意となり、「けりをつける」で、締めくくるという意となった。
+    > Consequently, "*keri*" came to signify the end of a chapter, and so the entire phrase came to mean "to bring something to a close."
